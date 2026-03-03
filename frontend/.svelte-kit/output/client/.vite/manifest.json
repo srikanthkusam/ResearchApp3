@@ -1,0 +1,107 @@
+{
+  ".svelte-kit/generated/client-optimized/app.js": {
+    "file": "_app/immutable/entry/app.BBTQ5JEp.js",
+    "name": "entry/app",
+    "src": ".svelte-kit/generated/client-optimized/app.js",
+    "isEntry": true,
+    "imports": [
+      "_DUXO3Sn5.js"
+    ],
+    "dynamicImports": [
+      ".svelte-kit/generated/client-optimized/nodes/0.js",
+      ".svelte-kit/generated/client-optimized/nodes/1.js",
+      ".svelte-kit/generated/client-optimized/nodes/2.js"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/0.js": {
+    "file": "_app/immutable/nodes/0.CRZPCO15.js",
+    "name": "nodes/0",
+    "src": ".svelte-kit/generated/client-optimized/nodes/0.js",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_HeB_6Xbg.js"
+    ],
+    "css": [
+      "_app/immutable/assets/0.JxJ4vTQj.css"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/1.js": {
+    "file": "_app/immutable/nodes/1.CE7izH-B.js",
+    "name": "nodes/1",
+    "src": ".svelte-kit/generated/client-optimized/nodes/1.js",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_HeB_6Xbg.js",
+      "_CyyE8-H3.js",
+      "_klc0nVye.js",
+      "_DUXO3Sn5.js"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/2.js": {
+    "file": "_app/immutable/nodes/2.CaUPCbVt.js",
+    "name": "nodes/2",
+    "src": ".svelte-kit/generated/client-optimized/nodes/2.js",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_HeB_6Xbg.js",
+      "_CyyE8-H3.js",
+      "_CmwgHIkE.js"
+    ]
+  },
+  "_CmwgHIkE.js": {
+    "file": "_app/immutable/chunks/CmwgHIkE.js",
+    "name": "index-server",
+    "imports": [
+      "_HeB_6Xbg.js"
+    ]
+  },
+  "_CyyE8-H3.js": {
+    "file": "_app/immutable/chunks/CyyE8-H3.js",
+    "name": "this",
+    "imports": [
+      "_HeB_6Xbg.js"
+    ]
+  },
+  "_DUXO3Sn5.js": {
+    "file": "_app/immutable/chunks/DUXO3Sn5.js",
+    "name": "root",
+    "imports": [
+      "_HeB_6Xbg.js",
+      "_CyyE8-H3.js"
+    ]
+  },
+  "_HeB_6Xbg.js": {
+    "file": "_app/immutable/chunks/HeB_6Xbg.js",
+    "name": "disclose-version"
+  },
+  "__vite-browser-external": {
+    "file": "_app/immutable/chunks/BIHI7g3E.js",
+    "name": "__vite-browser-external",
+    "src": "__vite-browser-external",
+    "isDynamicEntry": true
+  },
+  "_klc0nVye.js": {
+    "file": "_app/immutable/chunks/klc0nVye.js",
+    "name": "entry",
+    "imports": [
+      "_DUXO3Sn5.js",
+      "_HeB_6Xbg.js",
+      "_CmwgHIkE.js"
+    ],
+    "dynamicImports": [
+      "__vite-browser-external"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/client/entry.js": {
+    "file": "_app/immutable/entry/start.DsTz2Hoj.js",
+    "name": "entry/start",
+    "src": "node_modules/@sveltejs/kit/src/runtime/client/entry.js",
+    "isEntry": true,
+    "imports": [
+      "_klc0nVye.js"
+    ]
+  }
+}
